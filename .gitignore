@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Ignore secret credential and token files
+credentials.json
+token.json
+tokens.json
+.env
+
+# Python cache, virtual environments, etc.
+uv.lock

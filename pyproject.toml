@@ -1,0 +1,26 @@
+[project]
+name = "google-classroom-mcp"
+version = "0.1.0"
+description = "MCP server for Google Classroom integration"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "crewai>=0.165.1",
+    "google-api-python-client>=2.179.0",
+    "google-auth>=2.40.3",
+    "google-auth-httplib2>=0.2.0",
+    "google-auth-oauthlib>=1.2.2",
+    "langchain-anthropic>=0.3.19",
+    "mcp>=1.13.0",
+    "pdfplumber>=0.11.7",
+    "pydantic>=2.11.7",
+]
+[project.scripts]
+google-classroom-mcp = "google_classroom_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = []
